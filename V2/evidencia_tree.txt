@@ -1,0 +1,29 @@
+sistema_educativo
+├── aplicaciones
+│   ├── editor_texto
+│   ├── navegador
+│   └── terminal
+└── usuarios
+    ├── ana
+    │   ├── documentos
+    │   │   └── informe.txt
+    │   ├── imagenes
+    │   │   └── foto.png
+    │   └── proyectos
+    │       └── codigo.py
+    ├── brayan
+    │   ├── documentos
+    │   │   └── tarea.txt
+    │   ├── imagenes
+    │   │   └── perfil.png
+    │   └── proyectos
+    │       └── app.py
+    └── carla
+        ├── documentos
+        │   └── notas.txt
+        ├── imagenes
+        │   └── diseno.png
+        └── proyectos
+            └── main.py
+
+18 directories, 9 files
